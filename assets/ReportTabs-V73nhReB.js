@@ -1,1 +1,0 @@
-import{Mt as e,g as t}from"./useButton-_wvmZgWy.js";import{t as n}from"./sections-D50oaQb9.js";import{t as r}from"./SectionTabs-BXvEgoXo.js";import{t as i}from"./strings-hQiL_Qov.js";var a=e();function o(){let e=t(i);return(0,a.jsx)(r,{label:e.title,tabs:n(`laporan`)})}export{o as t};

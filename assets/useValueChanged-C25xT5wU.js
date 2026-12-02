@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-CbXtAM7H.js";import{G as t,Nt as n,S as r}from"./useButton-_wvmZgWy.js";var i=e(n(),1);function a(e,n){let a=i.useRef(e),o=r(n);t(()=>{a.current!==e&&o(a.current),a.current=e},[e,o])}export{a as t};
